@@ -1,3 +1,34 @@
+# Frontend – DON'T LIFT AUTOMOTIVE Website Project AECS
+
+This repository contains the **frontend** of our project, built with **HTML, CSS, and JavaScript** with Nuxt as the framework.  
+It provides the user interface (UI) and communicates with the Laravel backend via API calls.
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** [Nuxt 3](https://nuxt.com/docs)  
+- **Languages:** HTML, CSS, JavaScript  
+- **Styling:** Pure CSS + [Google Fonts](https://fonts.google.com/)  
+- **Package Manager:** npm (or yarn/pnpm)  
+- **Backend API:** Laravel (connected over REST/JSON)  
+
+---
+
+## 📂 What This Frontend Does
+
+- Provides the **user-facing interface** for the system  
+- Fetches and sends data to the Laravel backend API  
+- Uses Nuxt’s structure for **pages, components, and layouts**  
+- Styled with plain CSS and Google Fonts (no CSS frameworks)  
+
+---
+
+
+### Documentation and more information on Nuxt below.
+
+
+
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
